@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="샘플 일러스트">
+<rect width="400" height="400" fill="#E9EBEE"/>
+<ellipse cx="200" cy="330" rx="138" ry="12" fill="#D3D7DC"/>
+<path d="M62 214h276q-10 112-104 112h-68Q72 326 62 214z" fill="#AEB6BF"/>
+<path d="M88 152h224q-8 92-84 92h-56q-76 0-84-92z" fill="#C3CAD1"/>
+<path d="M114 96h172q-6 74-64 74h-44q-58 0-64-74z" fill="#D9DEE3"/>
+<g stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M54 214h292M80 152h240M106 96h188"/></g>
+<g fill="none" stroke="#7F8994" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 19"><path d="M106 252h192M122 276h160M150 300h106M128 186h148M152 210h100M148 120h108M166 142h74"/></g>
+<path d="M176 88q-6-42 30-54 10 34-14 54z" fill="#8FB59B"/><path d="M204 88q0-32 34-38 4 28-18 38z" fill="#6E9C7C"/>
+<text x="372" y="378" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="600" fill="#1C1D21" fill-opacity=".5">샘플</text></svg>

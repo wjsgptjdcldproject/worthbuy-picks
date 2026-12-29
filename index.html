@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>돈값하네 픽 — 산 돈 값 하는지 검증한 꿀템</title>
+  <meta name="description" content="산 돈 값 하는지 검증한 꿀템">
+  <meta name="theme-color" content="#FAF6F2">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="frame" id="frame">
+    <div class="scroller" id="scroller">
+      <header class="site-header">
+        <img class="brand-mark" src="./assets/img/channel.png" width="44" height="44" alt="">
+        <div class="brand">
+          <h1 class="brand-name">돈값하네 픽 <span class="wordmark" lang="en">WORTHBUY PICKS</span></h1>
+          <p class="brand-sub"><span>@worth._.buy · @worth_buy_official</span> <span>산 돈 값 하는지 검증한 꿀템</span></p>
+        </div>
+        <span class="stamp" lang="en" aria-hidden="true">VERIFIED</span>
+      </header>
+
+      <section class="top-disclosure" aria-label="대가성 고지"><p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></section>
+
+      <main>
+        <p class="search-guide" id="search-guide">영상 번호(예: 01 · N01) 입력 → 링크 직행 · 목록은 최근에 올린 순서예요</p>
+        <div class="search">
+          <input id="search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"
+                 aria-label="상품 검색" placeholder="번호 · 상품명 검색 (예: 01)">
+          <button id="search-clear" class="icon-btn" type="button" aria-label="검색어 지우기" hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="카테고리"></div>
+
+        <section class="top3" id="top3" aria-labelledby="top3-title">
+          <div class="top3-head">
+            <h2 id="top3-title">먼저 볼 3</h2>
+            <p class="top3-sub">번호와 한 줄 요약으로 빠르게</p>
+          </div>
+          <div class="top3-list" id="top3-list"></div>
+        </section>
+
+        <p class="summary" id="summary" role="status">상품을 불러오는 중이에요</p>
+        <div class="list" id="list"></div>
+        <noscript><p class="notice">상품을 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+      </main>
+
+      <footer class="footer">
+        <p class="footer-brand">돈값하네 픽 · @worth._.buy · @worth_buy_official</p>
+        <section class="disclosure" aria-labelledby="disclosure-title">
+          <h2 id="disclosure-title">쿠팡 파트너스 안내</h2>
+          <p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+        </section>
+        <p>상품 가격·재고·배송 정보는 쿠팡에서 확인하세요.</p>
+        <p>이 사이트의 상품 링크는 공유용 주소(?id=번호)로 복사할 수 있습니다.</p>
+      </footer>
+    </div>
+
+    <aside class="notice-bar" aria-label="대가성 고지"><p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>
