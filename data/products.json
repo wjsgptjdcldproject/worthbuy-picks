@@ -7,7 +7,7 @@
     "color": "#EE6447", "soft": "#FDEDE8",
     "url": "https://wjsgptjdcldproject.github.io/worthbuy-picks/"
   },
-  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.",
   "platforms": {
     "coupang": {"code": null, "label": "쿠팡", "cta": "쿠팡에서 보기 →"},
     "naver": {"code": "N", "label": "네이버", "cta": "네이버에서 보기 →"},

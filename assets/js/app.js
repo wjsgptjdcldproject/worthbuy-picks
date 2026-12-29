@@ -317,7 +317,13 @@
     } else {
       hit = el('a', 'card-hit');
       hit.setAttribute('aria-label', product.name + ' 제휴 링크로 이동');
-      bindLink(hit, product, product.links[0]);
+      var primaryLink = product.links[0];
+      if (options.platform) {
+        for (var pi = 0; pi < product.links.length; pi++) {
+          if (product.links[pi].platform === options.platform) { primaryLink = product.links[pi]; break; }
+        }
+      }
+      bindLink(hit, product, primaryLink);
     }
     hit.appendChild(thumb(product, 96));
     hit.appendChild(cardBody(product));
@@ -348,6 +354,9 @@
 
     if (exact) {
       items = [exact];
+    } else if (hit) {
+      // 번호 형식인데 해당 번호 상품이 없으면 글이 아니라 '번호 없음' 안내 + 최신 목록 전체
+      items = state.products.slice();
     } else {
       var needle = normalize(state.query).replace(/^#/, '');
       items = needle
@@ -363,7 +372,7 @@
         return product.key !== state.shared.key;
       }));
     }
-    return { items: items, exact: exact, platform: exact ? hit.platform : '' };
+    return { items: items, exact: exact, platform: exact ? hit.platform : '', missing: Boolean(hit && !exact) };
   }
 
   function summaryText(view) {
@@ -374,6 +383,7 @@
         return '#' + view.exact.number + ' 상품에는 ' + platformOf(view.platform).label + ' 링크가 없어요';
       }
     }
+    if (view.missing) return '해당 번호 상품이 없어요 · 전체 ' + count;
     if (state.query.trim()) return '검색 결과 ' + count;
     if (state.category) return state.category + ' ' + count + ' · 최신순';
     return '전체 ' + count + ' · 최신순';
@@ -390,6 +400,14 @@
     Array.prototype.forEach.call(dom.chips.children, function (chip) {
       chip.setAttribute('aria-pressed', String(chip.dataset.category === state.category));
     });
+
+    if (view.missing) {
+      showNotice('번호를 다시 확인해 주세요');
+      state.missNotice = true;
+    } else if (state.missNotice) {
+      showNotice('');
+      state.missNotice = false;
+    }
 
     dom.summary.hidden = false;
     dom.summary.textContent = summaryText(view);
@@ -603,7 +621,7 @@
     state.query = dom.search.value;
     // 번호로 찾을 때는 고른 카테고리와 상관없이 그 상품을 보여 준다.
     var hit = parseNumber(state.query);
-    if (hit && state.byKey[hit.key]) state.category = '';
+    if (hit) state.category = '';
     if (state.products.length) render();
     else dom.clear.hidden = !state.query;
   });
