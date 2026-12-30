@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "products": {
     "01": {
       "youtube": {
@@ -61,28 +61,6 @@
         "status": "uploaded",
         "url": "https://www.instagram.com/worth._.buy/reel/Dhk0jXFgOaU/",
         "uploaded_at": "2026-12-30T23:09:37+09:00"
-      },
-      "threads": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
-      }
-    },
-    "04": {
-      "youtube": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
-      },
-      "tiktok": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
-      },
-      "instagram": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
       },
       "threads": {
         "status": "not_uploaded",
