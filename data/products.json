@@ -1,49 +1,183 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "site": {
-    "id": "worthbuy", "name": "돈값하네 픽", "wordmark": "WORTHBUY PICKS",
-    "handles": ["@worth._.buy", "@worth_buy_official"],
+    "id": "worthbuy",
+    "name": "돈값하네 픽",
+    "wordmark": "WORTHBUY PICKS",
+    "handles": [
+      "@worth._.buy",
+      "@worth_buy_official"
+    ],
     "tagline": "산 돈 값 하는지 검증한 꿀템",
-    "color": "#EE6447", "soft": "#FDEDE8",
-    "url": "https://wjsgptjdcldproject.github.io/worthbuy-picks/"
+    "cadence": "하루 1편 목표 · 올린 순서대로 번호가 붙어요",
+    "url": "https://wjsgptjdcldproject.github.io/worthbuy-picks/",
+    "topBasis": "조회수 집계 전"
   },
-  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스·네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "categories": [
+    "전체",
+    "주방",
+    "수납",
+    "테크",
+    "생활",
+    "가전"
+  ],
   "platforms": {
-    "coupang": {"code": null, "label": "쿠팡", "cta": "쿠팡에서 보기 →"},
-    "naver": {"code": "N", "label": "네이버", "cta": "네이버에서 보기 →"},
-    "kakao": {"code": "G", "label": "카카오선물", "cta": "카카오선물에서 보기 →"},
-    "toss": {"code": "T", "label": "토스", "cta": "토스에서 보기 →"}
+    "coupang": {
+      "code": null,
+      "label": "쿠팡",
+      "cta": "쿠팡에서 보기"
+    },
+    "naver": {
+      "code": "N",
+      "label": "네이버",
+      "cta": "네이버에서 보기"
+    }
   },
   "products": [
     {
-      "id": "01", "number": "01",
-      "name": "차량용 무선 충전 거치대",
-      "point": "올려 두면 자동으로 잡고 15W로 빠르게 충전해요",
-      "desc": "휴대폰을 올리면 지지대가 자동으로 조여 주는 차량용 무선 충전 거치대예요. 충전 중에도 화면이 한눈에 보이고, 시동이 꺼지면 자동으로 열려 편하게 뺄 수 있어요.",
-      "category": "가전·디지털", "price": "2만~3만원대", "priceChecked": "2026-12-29",
-      "image": "assets/img/product-01.svg",
-      "added": "2026-12-27", "top": 1, "sample": true,
-      "links": [{"platform": "coupang", "url": "#"}, {"platform": "naver", "url": "#"}]
+      "id": "01",
+      "number": "01",
+      "name": "슐레 스텐 쿠키프레스, 1개",
+      "category": "주방",
+      "point": "손잡이를 누르면 같은 모양 쿠키가 줄줄이 찍혀요",
+      "passNote": "반죽이 묽거나 팬에 붙으면 모양이 안 나와요 — 되직하게 맞춰야 해요",
+      "price": {
+        "now": 19160,
+        "list": 34500,
+        "discount": 44,
+        "checked": "2026-12-30",
+        "note": "12-29 쿠팡 검색목록 19,160원(정가 34,500원) · 12-30 가격추적 19,160원 · 관측 최저 8,610원"
+      },
+      "review": {
+        "count": 35,
+        "rating": null,
+        "checked": "2026-12-30"
+      },
+      "summary": {
+        "pros": [
+          "반죽을 실린더에 넣고 손잡이를 누르면 모양이 한 번에 찍혀요",
+          "손으로 빚은 쿠키처럼 모양이 삐뚤어지지 않아요",
+          "스테인리스 재질이라 오래 써도 눌러붙는 느낌이 적어요"
+        ],
+        "cons": [
+          "반죽이 묽거나 팬에 달라붙으면 모양이 뭉개져요",
+          "금속 부품이 많아 설거지할 때 하나씩 분리해 씻어야 해요"
+        ],
+        "checks": [
+          "쿠팡 상품 페이지 구성품(디스크 개수·종류)은 [미확인] — 받은 뒤 확인하세요",
+          "가격은 확인일(2026-12-30) 기준이에요. 결제 전 쿠팡에서 다시 확인하세요"
+        ],
+        "reviews": "쿠팡 리뷰 35건 · 평점 [미확인] · 리뷰 원문 [미확인]"
+      },
+      "links": [
+        {
+          "platform": "coupang",
+          "url": "https://www.coupang.com/vp/products/92468144",
+          "subId": "WB01",
+          "affiliate": false,
+          "note": "쿠팡 상품 페이지 직행 · 파트너스 단축 링크 발급 대기"
+        }
+      ],
+      "image": "assets/img/product-01.webp",
+      "added": "2026-12-29",
+      "top": 1
     },
     {
-      "id": "02", "number": "02",
-      "name": "무선 핸디 청소기",
-      "point": "소파 틈·차량 시트 사이 먼지를 5분이면 정리해요",
-      "desc": "가볍게 들고 소파 틈, 차량 시트 사이, 책상 위 먼지를 바로 쓸어 담는 무선 핸디 청소기예요. 필요한 곳에 바로 꺼내 쓸 수 있어요.",
-      "category": "생활", "price": "3만~5만원대", "priceChecked": "2026-12-29",
-      "image": "assets/img/product-02.svg",
-      "added": "2026-12-28", "top": 2, "sample": true,
-      "links": [{"platform": "coupang", "url": "#"}]
+      "id": "02",
+      "number": "02",
+      "name": "앤커 파워뱅크 10000mAh 22.5W 보조배터리 A1257 (C타입 일체형)",
+      "category": "테크",
+      "point": "케이블이 본체에 붙어 있어 선을 따로 안 챙겨요",
+      "passNote": "무선충전은 안 돼요 — 폰을 붙여 충전하고 싶으면 패스",
+      "price": {
+        "now": 32900,
+        "list": 34990,
+        "discount": 5,
+        "checked": "2026-12-30",
+        "note": "네이버 쇼핑 커넥트 2026-12-30 기준"
+      },
+      "review": {
+        "count": 2188,
+        "rating": 4.9,
+        "checked": "2026-12-30"
+      },
+      "summary": {
+        "pros": [
+          "C타입 케이블이 일체형이라 따로 선을 챙길 필요가 없어요",
+          "10,000mAh · 최대 22.5W 출력이에요",
+          "약 200g · 약 114×71×16mm로 가방에 넣기 부담이 적어요"
+        ],
+        "cons": [
+          "무선충전 기능이 없어요",
+          "출력이 22.5W라 노트북 충전용으로는 부족해요"
+        ],
+        "checks": [
+          "KC 인증 YU10503-24002A · 정격 10,000mAh",
+          "구매일로부터 최대 24개월 보증(고객 과실 제외)"
+        ],
+        "reviews": "네이버 평점 4.9 · 리뷰 2,188건(2026-12-30 기준) · 원문 [미확인]"
+      },
+      "links": [
+        {
+          "platform": "naver",
+          "url": "https://naver.me/xRgenM8r",
+          "subId": null,
+          "affiliate": true,
+          "note": "네이버 쇼핑 커넥트 발급 링크"
+        }
+      ],
+      "image": "assets/img/product-02.webp",
+      "added": "2026-12-30",
+      "top": 3
     },
     {
-      "id": "03", "number": "03",
-      "name": "스테인리스 멀티 채반 3종",
-      "point": "씻고 불리고 말리는 걸 한 번에, 겹쳐서 보관해요",
-      "desc": "크기 다른 스테인리스 채반 3종 세트예요. 씻은 채소 물기를 빼거나 식기를 말릴 때 두루 쓰고, 겹쳐 쌓아 보관할 수 있어요.",
-      "category": "주방", "price": "1만~2만원대", "priceChecked": "2026-12-29",
-      "image": "assets/img/product-03.svg",
-      "added": "2026-12-29", "top": 3, "sample": true,
-      "links": [{"platform": "coupang", "url": "#"}]
+      "id": "03",
+      "number": "03",
+      "name": "이어맥 팬톤 맥세이프 보조배터리 10000mAh (C타입·8핀 내장)",
+      "category": "테크",
+      "point": "폰을 붙이면 15W 무선, 케이블도 본체에 들어 있어요",
+      "passNote": "두께 23mm·206g — 얇고 가벼운 걸 원하면 패스",
+      "price": {
+        "now": 27900,
+        "list": 34900,
+        "discount": 20,
+        "checked": "2026-12-30",
+        "note": "네이버 쇼핑 커넥트 2026-12-30 기준"
+      },
+      "review": {
+        "count": 15304,
+        "rating": 4.85,
+        "checked": "2026-12-30"
+      },
+      "summary": {
+        "pros": [
+          "맥세이프로 붙여 최대 15W 무선충전이 돼요",
+          "C타입·라이트닝 8핀 케이블이 본체에 내장돼 있어요",
+          "접이식 스탠드가 있어 영상 볼 때 세워 둘 수 있어요"
+        ],
+        "cons": [
+          "두께 23mm · 약 206g으로 슬림형은 아니에요",
+          "무선충전은 맥세이프 지원 기기에서만 제 속도가 나와요"
+        ],
+        "checks": [
+          "KC 인증 XU102998-25015 · 정격 3.85V 10,000mAh(38.5Wh)",
+          "구매 후 1년 이내 품질보증"
+        ],
+        "reviews": "네이버 평점 4.85 · 리뷰 15,304건(2026-12-30 기준) · 원문 [미확인]"
+      },
+      "links": [
+        {
+          "platform": "naver",
+          "url": "https://naver.me/xQJftAtR",
+          "subId": null,
+          "affiliate": true,
+          "note": "네이버 쇼핑 커넥트 발급 링크"
+        }
+      ],
+      "image": "assets/img/product-03.webp",
+      "added": "2026-12-30",
+      "top": 2
     }
   ]
 }

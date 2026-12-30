@@ -5,63 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>돈값하네 픽 — 산 돈 값 하는지 검증한 꿀템</title>
   <meta name="description" content="산 돈 값 하는지 검증한 꿀템">
-  <meta name="theme-color" content="#FAF6F2">
   <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <script src="./assets/js/app.js" defer></script>
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
 </head>
 <body>
-  <div class="frame" id="frame">
-    <div class="scroller" id="scroller">
-      <header class="site-header">
-        <img class="brand-mark" src="./assets/img/channel.png" width="44" height="44" alt="">
-        <div class="brand">
-          <h1 class="brand-name">돈값하네 픽 <span class="wordmark" lang="en">WORTHBUY PICKS</span></h1>
-          <p class="brand-sub"><span>@worth._.buy · @worth_buy_official</span> <span>산 돈 값 하는지 검증한 꿀템</span></p>
+  <div class="page" id="page">
+    <header class="site-head">
+      <div class="brand">
+        <img class="brand-mark" src="assets/img/channel.png" width="40" height="40" alt="">
+        <div class="brand-text">
+          <h1 class="brand-name">돈값하네 픽</h1>
+          <p class="brand-sub">@worth._.buy · @worth_buy_official</p>
         </div>
-        <span class="stamp" lang="en" aria-hidden="true">VERIFIED</span>
-      </header>
+      </div>
+      <p class="cadence" id="cadence">하루 1편 목표 · 올린 순서대로 번호가 붙어요</p>
+    </header>
 
-      <section class="top-disclosure" aria-label="대가성 고지"><p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.</p></section>
+    <p class="disclosure-bar" id="disclosure-top">쿠팡 파트너스·네이버 쇼핑 커넥트 활동으로 수수료를 받습니다.</p>
 
-      <main>
-        <p class="search-guide" id="search-guide">영상 번호(예: 01 · N01) 입력 → 링크 직행 · 목록은 최근에 올린 순서예요</p>
-        <div class="search">
-          <input id="search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"
-                 aria-label="상품 검색" placeholder="번호 · 상품명 검색 (예: 01)">
-          <button id="search-clear" class="icon-btn" type="button" aria-label="검색어 지우기" hidden>
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-          </button>
+    <main>
+      <noscript><p class="notice">상품 목록을 보려면 브라우저 설정에서 자바스크립트를 켜 주세요.</p></noscript>
+
+      <div class="search" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <input id="search" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+               aria-label="번호 또는 상품명 검색" placeholder="번호·상품명 검색 (예: 01, 쿠키)">
+        <button id="search-clear" class="search-clear" type="button" aria-label="검색어와 필터 지우기" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="카테고리"></div>
+
+      <section class="top3" id="top3" aria-labelledby="top3-title" hidden>
+        <div class="top3-head" id="top3-head">
+          <h2 class="top3-title" id="top3-title">🔥 많이 본 TOP 3</h2>
         </div>
-        <div class="chips" id="chips" role="group" aria-label="카테고리"></div>
+        <ol class="top3-list" id="top3-list"></ol>
+      </section>
 
-        <section class="top3" id="top3" aria-labelledby="top3-title">
-          <div class="top3-head">
-            <h2 id="top3-title">먼저 볼 3</h2>
-            <p class="top3-sub">번호와 한 줄 요약으로 빠르게</p>
-          </div>
-          <div class="top3-list" id="top3-list"></div>
-        </section>
-
-        <p class="summary" id="summary" role="status">상품을 불러오는 중이에요</p>
+      <section aria-labelledby="list-title">
+        <div class="sec-head">
+          <h2 class="sec-title" id="list-title">최신 업데이트</h2>
+          <p class="count" id="count" aria-live="polite"></p>
+        </div>
+        <p class="sec-note">올린 순서대로 · 최신이 위</p>
         <div class="list" id="list"></div>
-        <noscript><p class="notice">상품을 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
-      </main>
+        <div class="empty" id="empty" hidden>
+          <p>조건에 맞는 상품이 없어요</p>
+          <button class="btn-line" id="reset" type="button">필터 초기화</button>
+        </div>
+      </section>
+    </main>
 
-      <footer class="footer">
-        <p class="footer-brand">돈값하네 픽 · @worth._.buy · @worth_buy_official</p>
-        <section class="disclosure" aria-labelledby="disclosure-title">
-          <h2 id="disclosure-title">쿠팡 파트너스 안내</h2>
-          <p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.</p>
-        </section>
-        <p>상품 가격·재고·배송 정보는 쿠팡에서 확인하세요.</p>
-        <p>이 사이트의 상품 링크는 공유용 주소(?id=번호)로 복사할 수 있습니다.</p>
-      </footer>
-    </div>
-
-    <aside class="notice-bar" aria-label="대가성 고지"><p data-disclosure>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.</p></aside>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <footer class="site-foot">
+      <p class="footer-brand">돈값하네 픽 · @worth._.buy · @worth_buy_official</p>
+      <p id="disclosure-bottom">이 페이지의 링크는 쿠팡 파트너스·네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p>가격·재고·배송 정보는 판매처에서 확인하세요.</p>
+      <p>© 2026 돈값하네</p>
+    </footer>
   </div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button class="modal-close" id="modal-close" type="button" aria-label="닫기">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <template id="icon-out">
+    <svg class="icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">
+      <path d="M8 6h10v10M18 6L6.5 17.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </template>
+  <template id="icon-pros">
+    <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </template>
+  <template id="icon-cons">
+    <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+  </template>
+  <template id="icon-checks">
+    <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <path d="M12 5v9M12 18.6v.1" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+    </svg>
+  </template>
 </body>
 </html>
