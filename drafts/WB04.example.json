@@ -1,0 +1,68 @@
+{
+  "_note": "초안 모양을 보여주는 예시입니다. --dry-run 전용이며 실제로 등록하지 않습니다. 복사해 쓸 때는 _note와 _example을 지우세요. id·number는 등록할 때 자동으로 붙습니다.",
+  "_example": true,
+  "name": "예시 상품(등록 금지)",
+  "category": "생활",
+  "point": "한 줄 특징을 여기에 적어요",
+  "passNote": "이 상품이 맞지 않는 사람을 적어요",
+  "price": {
+    "now": 15000,
+    "list": 20000,
+    "discount": 25,
+    "checked": "2026-12-30",
+    "note": "가격을 확인한 곳과 날짜"
+  },
+  "review": {
+    "count": 0,
+    "rating": null,
+    "checked": "2026-12-30"
+  },
+  "summary": {
+    "pros": [
+      "장점 조사 기록"
+    ],
+    "cons": [
+      "단점 조사 기록"
+    ],
+    "checks": [
+      "확인할 점"
+    ],
+    "reviews": "리뷰 조사 기록"
+  },
+  "links": [
+    {
+      "platform": "naver",
+      "url": "https://naver.me/example",
+      "subId": null,
+      "affiliate": false,
+      "note": "제휴 링크를 발급받으면 url을 바꾸고 affiliate를 true로"
+    }
+  ],
+  "image": "assets/img/product-04.webp",
+  "specs": [
+    "스펙 1",
+    "스펙 2"
+  ],
+  "compare": {
+    "before": "쓰기 전 불편한 점",
+    "after": "쓰고 나서 달라지는 점"
+  },
+  "why": "고른 이유를 한 문장으로 적어요.",
+  "fit": [
+    "이런 분께 맞아요"
+  ],
+  "buyCheck": [
+    "구매 전에 확인할 점"
+  ],
+  "sns": {
+    "title": "영상 제목([광고]는 자동으로 붙어요)",
+    "titleAlt": [
+      "대안 제목 1",
+      "대안 제목 2"
+    ],
+    "hashtags": [
+      "#돈값하네",
+      "#꿀템"
+    ]
+  }
+}

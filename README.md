@@ -17,9 +17,19 @@ assets/css/style.css     색 토큰과 스타일
 assets/js/app.js         목록·검색·칩·딥링크·3초 팩트체크
 assets/fonts/            Pretendard 가변 글꼴 서브셋(굵기 45~930)
 assets/img/              로고와 상품 사진(개당 200KB 이하)
-data/products.json       상품 데이터 — 평소에는 이 파일만 고칩니다
+data/products.json       상품 데이터
+data/number_seq.json     마지막으로 발급한 번호(재사용 방지)
+data/uploads.json        번호별 4채널 업로드 상태
+drafts/                  새 상품 초안. WB04.example.json은 모양을 보여주는 예시
 SEED_PRODUCTS.json       수치 대조용 원본(게이트 30번)
 scripts/gate.mjs         배포 전 검사 30항
+scripts/register-product.mjs  번호 자동 배정과 상품 등록
+scripts/sns-kit.mjs      채널별 SNS 문구 생성
+scripts/mark-upload.mjs  업로드 주소 기록
+scripts/deploy-check.mjs 배포 반영 확인
+scripts/lib/common.mjs   위 네 스크립트의 공통 도구
+out/                     생성한 SNS 문구(git 제외)
+PIPELINE.md              새 영상 1편의 전체 절차와 문구 규격
 ```
 
 ## 레퍼런스와 같은 것
@@ -51,10 +61,21 @@ scripts/gate.mjs         배포 전 검사 30항
 
 ## 상품 추가·수정
 
-1. 정사각 사진을 `assets/img/product-04.webp`처럼 넣습니다.
-2. `data/products.json`의 `products`에 객체를 추가합니다.
-3. `node scripts/gate.mjs`를 실행해 `GATE PASS`를 확인합니다.
-4. commit·push 합니다.
+1. `drafts/WB04.example.json`을 복사해 초안을 만듭니다. `_note`와 `_example`은 지웁니다.
+2. 정사각 WebP 사진(200KB 이하)을 준비합니다. 초안의 `image`에는 `assets/img/product-04.webp`처럼 배정될 번호를 적습니다.
+3. 미리 검사한 뒤 등록합니다. 번호 배정, 사진 복사, 게이트 실행까지 자동입니다.
+
+```
+node scripts/register-product.mjs --draft drafts/WB04.json --image <사진.webp> --dry-run
+node scripts/register-product.mjs --draft drafts/WB04.json --image <사진.webp>
+```
+
+4. commit·push 한 뒤 `node scripts/deploy-check.mjs`로 반영을 확인합니다.
+
+SNS 문구 생성과 업로드 기록까지 포함한 전체 절차는 `PIPELINE.md`에 있습니다.
+
+기존 상품을 고칠 때는 `data/products.json`을 직접 편집하고 `node scripts/gate.mjs`로 `GATE PASS`를 확인합니다.
+새 상품도 직접 추가할 수 있지만, 이때는 `data/number_seq.json`의 `lastIssued`도 새 번호로 올려야 합니다.
 
 게이트 30번은 처음 등록한 01~03번의 이름·가격·링크·리뷰 수치를 `SEED_PRODUCTS.json`과 대조합니다.
 이 값을 다시 확인해 바꿀 때는 시드에도 같은 값을 넣어야 통과합니다. 새로 추가한 번호는 대조하지 않습니다.
@@ -79,6 +100,7 @@ scripts/gate.mjs         배포 전 검사 30항
 | `links[].subId` | `link.coupang.com` 주소에만 붙습니다. 비우면 `WB번호`를 씁니다 |
 | `top` | TOP 3 순위 1~3, 중복 불가. **상품이 6개 이상일 때만** 화면에 나옵니다 |
 | `added` | 추가한 날짜. 최신순 정렬 기준입니다 |
+| `sns` | 선택. SNS 키트용 `title`·`titleAlt`(최대 2개 사용)·`hashtags`. 화면에는 나오지 않습니다 |
 | `status` | `"ended"`면 확인일 자리에 `판매 종료`가 나오고 TOP 3에서 빠집니다 |
 
 `platforms`에는 판매처별 `label`(이름), `cta`(카드 버튼), `ctaLong`(모달 버튼), `program`(제휴 프로그램 이름)을 둡니다.
@@ -87,7 +109,8 @@ scripts/gate.mjs         배포 전 검사 30항
 ## 딥링크와 검색
 
 - 딥링크: `?id=01`, `?id=1`, `#01`, `?id=01&p=naver`(해당 판매처 버튼 강조)
-- 번호 검색: `01`, `1`, `#01`, `01번`, `wb01`
+- 번호 검색: `03`, `3`, `03번`, `#03`, `wb03`, `no.3`
+- 댓글 문구를 붙여넣어도 번호로 찾습니다: `03번 검색`, `03 검색`, `[03]`, `03번 보기`
 - 판매처 코드 검색: `N02` — 네이버 링크가 있는 02번 상품
 - 상품명·특징·카테고리·스펙·가격 일부로도 찾을 수 있고, 카테고리 칩과 함께 적용됩니다.
 - 없는 번호로 들어오면 전체 목록과 안내 문구가 나옵니다.

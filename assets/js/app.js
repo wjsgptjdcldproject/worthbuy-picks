@@ -313,18 +313,20 @@
 
   /* ---------- 검색 ---------- */
 
-  // 번호(01·1·#01·01번·wb01) / 플랫폼 코드(N02) / 일반 텍스트로 나눈다
+  // 번호(01·1·#01·01번·wb01·[01]·01번 검색) / 플랫폼 코드(N02) / 일반 텍스트로 나눈다
   function parseQuery(raw) {
     const text = compact(raw);
     if (text === '' || text === '#' || text === 'wb') return { type: 'all' };
 
-    const num = /^(#|wb|no\.?)?0*(\d{1,2})(번)?$/.exec(text);
+    // 댓글 문구를 붙여넣어도 찾도록 번호를 볼 때만 괄호와 끝말을 뗀다(상품명 검색에는 원문을 쓴다)
+    const code = text.replace(/[[\](){}]/g, '').replace(/(검색어|검색|보기)$/, '');
+    const num = /^(#|wb|no\.?)?0*(\d{1,2})(번)?$/.exec(code);
     if (num) {
       const number = num[2].padStart(2, '0');
       if (num[1] || num[3] || findProduct(number)) return { type: 'number', number };
     }
 
-    const coded = /^([a-z])0*(\d{1,2})$/.exec(text);
+    const coded = /^([a-z])0*(\d{1,2})$/.exec(code);
     if (coded) {
       const platform = Object.keys(state.platforms).find((key) => {
         const c = state.platforms[key].code;

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "updated": "2026-12-30",
+  "products": {
+    "01": {
+      "youtube": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "tiktok": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "instagram": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "threads": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      }
+    },
+    "02": {
+      "youtube": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "tiktok": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "instagram": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "threads": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      }
+    },
+    "03": {
+      "youtube": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "tiktok": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "instagram": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "threads": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      }
+    }
+  }
+}
