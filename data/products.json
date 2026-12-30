@@ -81,7 +81,11 @@
       ],
       "image": "assets/img/product-01.webp",
       "added": "2026-12-29",
-      "top": 1
+      "top": 1,
+      "specs": [
+        "스테인리스",
+        "1개"
+      ]
     },
     {
       "id": "02",
@@ -129,7 +133,13 @@
       ],
       "image": "assets/img/product-02.webp",
       "added": "2026-12-30",
-      "top": 3
+      "top": 3,
+      "specs": [
+        "10,000mAh",
+        "22.5W",
+        "C타입 일체형",
+        "약 200g"
+      ]
     },
     {
       "id": "03",
@@ -177,7 +187,13 @@
       ],
       "image": "assets/img/product-03.webp",
       "added": "2026-12-30",
-      "top": 2
+      "top": 2,
+      "specs": [
+        "15W 무선",
+        "C·8핀 내장",
+        "206g",
+        "접이식 스탠드"
+      ]
     }
   ]
 }
