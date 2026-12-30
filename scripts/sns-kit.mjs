@@ -12,6 +12,7 @@ const DEFAULT_TAGS = ['#돈값하네', '#꿀템', '#가성비템'];
 const DISCLOSURES = {
   '네이버 쇼핑 커넥트': '이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.',
   '쿠팡 파트너스': '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
+  'Temu 어필리에이트': '이 포스팅은 테무 어필리에이트 활동의 일환으로, 링크를 통한 구매 시 수수료를 제공받습니다.',
 };
 const LIMITS = { youtubeTitle: 100, threads: 500 };
 
@@ -44,6 +45,7 @@ function build(p, data, status) {
   const { now, list, discount } = p.price;
   const basis = [list ? `정가 ${won(list)}` : '', discount ? `${discount}% 할인` : ''].filter(Boolean).join(' → ');
   const price = `· 가격: ${won(now)}${basis ? ` (${basis})` : ''}`;
+  const priceNote = isText(p.price?.note) ? `· 가격 기준: ${p.price.note}` : null;
   const specs = `· ${p.specs.join(' · ')}`;
   const review = Number.isFinite(p.review?.count)
     ? `· 리뷰 ${comma(p.review.count)}건${Number.isFinite(p.review.rating) ? ` · 평점 ${p.review.rating}` : ''}`
@@ -53,7 +55,7 @@ function build(p, data, status) {
   const guide = `🔎 번호 안내 → 프로필 링크에서 ${keyword} 검색하면 바로 나옵니다`;
   const fixed = lines(notice, guide, `제품 링크 → ${url}`, `픽스허브 → ${deepLink}`);
   const description = lines(
-    notice, '', p.name, price, specs, review, `⛔ 이런 분은 패스: ${p.passNote}`, '',
+    notice, '', p.name, price, priceNote, specs, review, `⛔ 이런 분은 패스: ${p.passNote}`, '',
     `👉 제품 보기: ${url}`, `👉 번호 안내: 프로필 링크에서 ${keyword} 검색 → ${deepLink}`, '', tags);
   const threads = lines(title, '', notice, url);
   const reply = lines(`픽스허브 → ${deepLink}`, guide);
@@ -77,7 +79,7 @@ function build(p, data, status) {
     'tiktok.md': lines(head('틱톡'), '', '## 캡션', '', block(lines(title, notice, `👉 ${url}`, tags)), '', ...pinned),
     'instagram.md': lines(
       head('인스타그램'), '', '## 캡션', '',
-      block(lines(AD, headline, '', price, specs, review, '', notice, '',
+      block(lines(AD, headline, '', price, priceNote, specs, review, '', notice, '',
         `프로필 링크 또는 고정댓글 확인 👉 ${url}`, `또는 프로필 링크에서 ${keyword} 검색`, '', tags)), '', ...pinned),
     'threads.md': lines(head('스레드'), '', '## 본문', '', block(threads), '', '## 답글(고정)', '', block(reply)),
     'fixed_comment.txt': fixed,

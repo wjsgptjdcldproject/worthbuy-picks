@@ -14,10 +14,11 @@ const FONT = 'assets/fonts/PretendardVariable.woff2';
 const HOSTS = [
   'coupang.com', 'www.coupang.com', 'link.coupang.com',
   'naver.me', 'smartstore.naver.com', 'brand.naver.com', 'kko.to', 'toss.im',
+  'temu.com', 'www.temu.com', 'temu.to', 'share.temu.com',
 ];
 // 화면의 바깥 링크로 허용하는 주소(판매 링크는 products.json에만 둔다)
 const OUTLINKS = ['https://www.youtube.com/@worthbuythis', 'https://www.instagram.com/worth._.buy/'];
-const PLATFORMS = ['coupang', 'naver', 'kakao', 'toss'];
+const PLATFORMS = ['coupang', 'naver', 'kakao', 'toss', 'temu'];
 const BANNED_PHRASES = [
   '99%', '100%', '⭐ 4.9', '리뷰 1.2k', '로켓배송', '실시간 특가', '최저가', '만족도', '삶의 질 상승',
   '무조건', '완벽', '역대급', '미쳤다', '유일', '충격', '소름', '결론적으로', '여러분', '베스트', '인기 폭발',

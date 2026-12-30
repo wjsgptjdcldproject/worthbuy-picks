@@ -11,7 +11,8 @@
   const HOSTS = [
     'coupang.com', 'www.coupang.com', 'link.coupang.com',
     'naver.me', 'smartstore.naver.com', 'brand.naver.com',
-    'kko.to', 'toss.im'
+    'kko.to', 'toss.im',
+    'temu.com', 'www.temu.com', 'temu.to', 'share.temu.com'
   ];
 
   const $ = (id) => document.getElementById(id);
