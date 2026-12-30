@@ -67,7 +67,7 @@ node scripts/deploy-check.mjs
 | `out/sns/{번호}/` | 생성한 SNS 문구. git에 올리지 않습니다 | `sns-kit.mjs` |
 | `data/*.bak` | 등록 직전 백업. git에 올리지 않습니다 | `register-product.mjs` |
 
-저장소는 GitHub Pages로 공개됩니다. `out/`과 `*.bak`을 뺀 파일은 `drafts/`와 `data/uploads.json`까지 주소를 알면 누구나 볼 수 있습니다.
+사이트는 Cloudflare Pages(`https://worthbuy-official.pages.dev/`)로 공개됩니다. `out/`과 `*.bak`을 뺀 파일은 `drafts/`와 `data/uploads.json`까지 주소를 알면 누구나 볼 수 있습니다.
 
 ## 번호 규칙
 

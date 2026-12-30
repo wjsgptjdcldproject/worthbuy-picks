@@ -3,7 +3,7 @@
 돈값하네 채널(`@worth._.buy`)에서 소개한 상품을 번호로 찾는 제휴 링크 허브입니다.
 빌드 과정이 없는 정적 사이트이며 HTML·CSS·JS 파일을 그대로 올립니다.
 
-- 라이브: https://wjsgptjdcldproject.github.io/worthbuy-picks/
+- 라이브: https://worthbuy-official.pages.dev/
 - 디자인: `items.dearmywish.com`의 실측 수치(390×844, 1440×900)를 손 CSS로 1:1 구현
 - 데이터: 상품·가격·리뷰는 2026-12-30에 확인한 값만 사용
 - 검색엔진 비노출: `noindex, nofollow` 메타 + `robots.txt` 전체 차단
