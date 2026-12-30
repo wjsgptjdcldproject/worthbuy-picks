@@ -48,19 +48,19 @@
     },
     "03": {
       "youtube": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
+        "status": "uploaded",
+        "url": "https://youtube.com/shorts/indC76ujxXo",
+        "uploaded_at": "2026-12-30T21:42:37+09:00"
       },
       "tiktok": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
+        "status": "uploaded",
+        "url": "https://www.tiktok.com/@worth_buy_official/video/7725071432480197889",
+        "uploaded_at": "2026-12-30T21:42:38+09:00"
       },
       "instagram": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
+        "status": "uploaded",
+        "url": "https://www.instagram.com/worth_.buy/reel/Dhkq-AUAtju/",
+        "uploaded_at": "2026-12-30T21:42:38+09:00"
       },
       "threads": {
         "status": "not_uploaded",
