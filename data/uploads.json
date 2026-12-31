@@ -70,14 +70,14 @@
     },
     "05": {
       "youtube": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
+        "status": "uploaded",
+        "url": "https://youtube.com/shorts/yyNRi4Dp3Yc",
+        "uploaded_at": "2026-12-31T18:33:59+09:00"
       },
       "tiktok": {
-        "status": "not_uploaded",
-        "url": null,
-        "uploaded_at": null
+        "status": "uploaded",
+        "url": "https://www.tiktok.com/@worth_buy_official/video/7725401513379614004",
+        "uploaded_at": "2026-12-31T18:44:07+09:00"
       },
       "instagram": {
         "status": "not_uploaded",
