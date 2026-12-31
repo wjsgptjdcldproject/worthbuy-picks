@@ -67,6 +67,28 @@
         "url": null,
         "uploaded_at": null
       }
+    },
+    "05": {
+      "youtube": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "tiktok": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "instagram": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      },
+      "threads": {
+        "status": "not_uploaded",
+        "url": null,
+        "uploaded_at": null
+      }
     }
   }
 }
