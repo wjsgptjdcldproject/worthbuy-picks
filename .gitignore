@@ -1,3 +1,6 @@
 # 생성물 — Pages에 올리지 않는다
 out/
 *.bak
+
+# wrangler 로컬 캐시
+.wrangler/
